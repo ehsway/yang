@@ -1,0 +1,139 @@
+.panel {
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 12px;
+  flex-shrink: 0;
+  overflow-y: auto;
+  height: 100%;
+}
+
+.card {
+  background: var(--bg-panel);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 14px;
+}
+
+.cardTitle {
+  font-size: 13px;
+  color: var(--blue);
+  margin-bottom: 10px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid rgba(0, 150, 255, 0.2);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.cardTitle::before {
+  content: '';
+  width: 3px;
+  height: 14px;
+  background: var(--blue);
+  border-radius: 2px;
+}
+
+.equipItem {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.equipItem:last-child {
+  border-bottom: none;
+}
+
+.equipHeader {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+}
+
+.equipName {
+  color: var(--text-primary);
+}
+
+.equipDays {
+  font-weight: 600;
+}
+
+.equipBar {
+  height: 4px;
+  background: rgba(255,255,255,0.08);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.equipBarFill {
+  height: 100%;
+  border-radius: 2px;
+  transition: width 0.5s;
+}
+
+.colorGreen { background: var(--green); }
+.colorYellow { background: var(--yellow); }
+.colorOrange { background: #ff9100; }
+.colorRed { background: var(--red); }
+.textGreen { color: var(--green); }
+.textYellow { color: var(--yellow); }
+.textOrange { color: #ff9100; }
+.textRed { color: var(--red); }
+
+.workItem {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+  font-size: 12px;
+}
+
+.workItem:last-child {
+  border-bottom: none;
+}
+
+.workRow {
+  display: flex;
+  justify-content: space-between;
+  color: var(--text-secondary);
+}
+
+.workType {
+  color: var(--yellow);
+  font-weight: 600;
+}
+
+.fileItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+  font-size: 12px;
+}
+
+.fileItem:last-child {
+  border-bottom: none;
+}
+
+.fileTitle {
+  color: var(--text-primary);
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.fileTag {
+  flex-shrink: 0;
+  padding: 1px 8px;
+  border-radius: 3px;
+  font-size: 10px;
+  background: rgba(0,212,255,0.15);
+  color: var(--blue);
+  margin-left: 8px;
+}

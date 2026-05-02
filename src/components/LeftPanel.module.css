@@ -1,0 +1,129 @@
+.panel {
+  width: 260px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 12px;
+  flex-shrink: 0;
+  overflow-y: auto;
+  height: 100%;
+}
+
+.card {
+  background: var(--bg-panel);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 14px;
+}
+
+.cardTitle {
+  font-size: 13px;
+  color: var(--blue);
+  margin-bottom: 10px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid rgba(0, 150, 255, 0.2);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.cardTitle::before {
+  content: '';
+  width: 3px;
+  height: 14px;
+  background: var(--blue);
+  border-radius: 2px;
+}
+
+.riskGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.riskItem {
+  text-align: center;
+  padding: 10px 8px;
+  border-radius: 6px;
+  background: rgba(255,255,255,0.03);
+}
+
+.riskCount {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.riskLabel {
+  font-size: 11px;
+  color: var(--text-secondary);
+  margin-top: 2px;
+}
+
+.major { color: var(--red); text-shadow: 0 0 10px rgba(255,23,68,0.5); }
+.large { color: #ff9100; }
+.general { color: var(--yellow); }
+.low { color: var(--green); }
+
+.gaugeWrap {
+  height: 160px;
+  margin: -10px -8px;
+}
+
+.healthRate {
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--green);
+  text-shadow: 0 0 15px rgba(0,230,118,0.4);
+  text-align: center;
+  line-height: 1.2;
+}
+
+.healthLabel {
+  text-align: center;
+  font-size: 11px;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.healthSub {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: var(--text-secondary);
+  margin-top: 4px;
+}
+
+.healthBar {
+  height: 4px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 2px;
+  margin-top: 4px;
+  overflow: hidden;
+}
+
+.healthBarFill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--green), #69f0ae);
+  border-radius: 2px;
+  transition: width 0.5s;
+}
+
+.drillItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 0;
+  font-size: 12px;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.drillItem:last-child {
+  border-bottom: none;
+}
+
+.drillIcon {
+  color: var(--blue);
+  font-size: 14px;
+  flex-shrink: 0;
+}

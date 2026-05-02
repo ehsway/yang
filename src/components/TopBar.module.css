@@ -1,0 +1,155 @@
+.topBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 80px;
+  padding: 0 24px;
+  background: linear-gradient(180deg, rgba(10, 20, 35, 0.95), rgba(15, 25, 35, 0.8));
+  border-bottom: 1px solid var(--border-color);
+  position: relative;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.topBar::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--blue), transparent);
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.safeDaysWrap {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.safeDaysLabel {
+  font-size: 13px;
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+.safeDaysNumber {
+  font-size: 42px;
+  font-weight: 700;
+  color: var(--yellow);
+  text-shadow: 0 0 20px rgba(255, 171, 0, 0.5);
+  line-height: 1;
+}
+
+.safeDaysUnit {
+  font-size: 14px;
+  color: var(--yellow);
+  margin-left: 2px;
+}
+
+.slogan {
+  font-size: 13px;
+  color: var(--blue);
+  letter-spacing: 4px;
+  border-left: 1px solid rgba(0, 212, 255, 0.3);
+  padding-left: 16px;
+  opacity: 0.8;
+}
+
+.center {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--blue);
+  letter-spacing: 6px;
+  text-shadow: 0 0 10px rgba(0, 212, 255, 0.3);
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.datetime {
+  text-align: right;
+  line-height: 1.4;
+}
+
+.date {
+  font-size: 15px;
+  color: var(--text-primary);
+}
+
+.time {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.alertScroll {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 26px;
+  background: rgba(255, 23, 68, 0.15);
+  border-top: 1px solid rgba(255, 23, 68, 0.3);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+
+.alertIcon {
+  flex-shrink: 0;
+  padding: 0 12px;
+  color: var(--red);
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 26px;
+  background: rgba(255, 23, 68, 0.2);
+}
+
+.alertContent {
+  flex: 1;
+  overflow: hidden;
+  position: relative;
+  height: 26px;
+}
+
+.alertTrack {
+  display: flex;
+  white-space: nowrap;
+  animation: scrollAlert 80s linear infinite;
+  line-height: 26px;
+  font-size: 12px;
+  color: #ff8a80;
+}
+
+.alertItem {
+  margin-right: 60px;
+}
+
+.alertItem strong {
+  color: var(--red);
+}
+
+@keyframes scrollAlert {
+  0% { transform: translateX(100%); }
+  10% { transform: translateX(0); }
+  90% { transform: translateX(0); }
+  100% { transform: translateX(-100%); }
+}
